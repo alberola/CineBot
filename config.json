@@ -1,0 +1,14 @@
+{
+  "language": "es-ES",
+  "region": "ES",
+  "bot_name": "CineBot",
+  "count": 5,
+  "min_rating": 6.5,
+  "min_votes": 100,
+  "genres": [],
+  "include_series": true,
+  "show_providers": true,
+  "history_size": 150,
+  "pages": 5,
+  "tmdb_logo_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tmdb.new.logo.svg/330px-Tmdb.new.logo.svg.png"
+}
