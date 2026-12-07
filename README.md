@@ -1,60 +1,48 @@
-# \# 🎬 CineBot
+# 🎬 CineBot
 
-# 
+Bot de Discord desarrollado en Python que publica recomendaciones
+de películas y series utilizando la API de TMDB.
 
-# CineBot es un bot de Discord desarrollado en Python que utiliza la API de TMDB para recomendar películas y series de forma automática.
+## 🚀 Características
 
-# 
+- 5 películas y 5 series recomendadas cada viernes.
+- Publicaciones en canales independientes.
+- Póster, sinopsis, valoración y tráiler.
+- Información sobre plataformas de streaming en España.
+- Historial para evitar recomendaciones repetidas.
+- Ejecución automática mediante GitHub Actions.
 
-# Cada viernes publica una selección de películas y series en canales independientes, incluyendo información detallada sobre cada título.
+## ⚙️ Configuración
 
-# 
+Añadir los siguientes secrets en GitHub Actions:
 
-# \## ✨ Características
+| Secret | Descripción |
+|---|---|
+| `TMDB_TOKEN` | Token de lectura de TMDB |
+| `DISCORD_WEBHOOK_URL` | Webhook de películas |
+| `DISCORD_SERIES_WEBHOOK_URL` | Webhook de series |
 
-# 
+## 💻 Ejecución local
 
-# \- 🎬 Recomendaciones semanales de películas y series.
+Requiere Python 3.10 o superior.
 
-# \- 🔥 Selección de títulos en tendencia.
+```bash
+# Películas y series
+python bot.py
 
-# \- ⭐ Valoraciones y puntuaciones de TMDB.
+# Solo películas
+python bot.py --type movie
 
-# \- 🖼️ Póster oficial y sinopsis en español.
+# Solo series
+python bot.py --type tv
+```
 
-# \- ▶️ Enlaces a tráileres.
+## 📅 Ejecución automática
 
-# \- 🍿 Disponibilidad en plataformas de streaming en España.
+Todos los viernes a las 18:15 (Europe/Madrid) mediante GitHub Actions.
 
-# \- 🔄 Historial para evitar recomendaciones repetidas.
+Las preferencias pueden modificarse en `config.json`.
 
-# \- 🤖 Automatización mediante GitHub Actions, sin necesidad de un servidor propio.
+## 📚 Créditos
 
-# 
-
-# \## 🛠️ Tecnologías
-
-# 
-
-# \- Python
-
-# \- TMDB API
-
-# \- Discord Webhooks
-
-# \- GitHub Actions
-
-# 
-
-# \## Créditos
-
-# 
-
-# Datos e imágenes proporcionados por TMDB.
-
-# Información de streaming proporcionada por JustWatch.
-
-# 
-
-# This product uses the TMDB API but is not endorsed or certified by TMDB.
-
+Datos e imágenes proporcionados por [TMDB](https://
