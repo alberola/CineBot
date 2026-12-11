@@ -2,8 +2,7 @@ name: Recomendaciones de cine
 
 on:
   schedule:
-    - cron: '15 18 * * 5'
-      timezone: 'Europe/Madrid'
+    - cron: '*/5 * * * *'
 
   workflow_dispatch:
     inputs:
