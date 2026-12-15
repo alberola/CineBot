@@ -1,9 +1,6 @@
 name: Recomendaciones de cine
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
-
   workflow_dispatch:
     inputs:
       content_type:
