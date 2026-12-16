@@ -39,7 +39,9 @@ python bot.py --type tv
 
 ## 📅 Ejecución automática
 
-Todos los viernes a las 17:00 (Europe/Madrid) mediante GitHub Actions.
+Cada viernes a las 17:00 (Europe/Madrid), una tarea local de Codex escribe la fecha en `.github/cinebot-run.txt` en `main` con el mensaje de commit `Codex - Publicar recomendaciones semanales`. GitHub Actions publica entonces las películas y series. El equipo debe estar encendido, con Codex abierto y conectado a GitHub.
+
+También se puede iniciar el workflow manualmente desde GitHub Actions.
 
 Las preferencias pueden modificarse en `config.json`.
 
