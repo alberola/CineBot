@@ -39,7 +39,7 @@ python bot.py --type tv
 
 ## 📅 Ejecución automática
 
-Todos los viernes a las 18:15 (Europe/Madrid) mediante GitHub Actions.
+Todos los viernes a las 17:00 (Europe/Madrid) mediante GitHub Actions.
 
 Las preferencias pueden modificarse en `config.json`.
 
