@@ -1,9 +1,10 @@
 name: Recomendaciones de cine
 
 on:
-  schedule:
-    - cron: '0 17 * * 5'
-      timezone: 'Europe/Madrid'
+  push:
+    branches: [main]
+    paths:
+      - '.github/cinebot-run.txt'
 
   workflow_dispatch:
     inputs:
@@ -25,6 +26,7 @@ concurrency:
 
 jobs:
   publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Codex - Publicar recomendaciones semanales'
     runs-on: ubuntu-latest
 
     steps:
